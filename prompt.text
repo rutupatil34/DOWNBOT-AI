@@ -1,0 +1,19 @@
+create the fullstack application... this application will only contain the authetication logic
+
+use /backend-boilerplate skill for creating the backend server and according to backend create the frontend using react vite, use vite server proxy instead of cors, use tailwindcss for styling, and redux tool kit for state management.
+
+the backend skill state to use typescript but you will use javascript for building the server
+
+
+for UI design i want it to be simple, plenty of breadthing space, solid colors and seamless. use google stitch mcp server for creating the UI designs.
+
+in react use 4 layer architecture 
+Hooks (for state mangement and Api calling)
+UI (pages and component files)
+State (Redux slice code)
+API (Axios code for API calling to backend)
+
+each features (eg, Auth,Conversation) will have its own four layers
+
+
+this project is for Ai chat application (gemini,chatGpt,claude. etc) and its name is downbot.
